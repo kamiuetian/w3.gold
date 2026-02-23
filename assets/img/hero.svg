@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350" role="img" aria-label="Macro gold bar with digital DNA overlay">
+  <defs>
+    <linearGradient id="g0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="30%" cy="24%" r="70%">
+      <stop offset="0" stop-color="rgba(212,175,55,.26)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,.08)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="80%" cy="18%" r="70%">
+      <stop offset="0" stop-color="rgba(120,180,255,.12)"/>
+      <stop offset="1" stop-color="rgba(120,180,255,0)"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="2400" height="1350" fill="url(#g0)"/>
+  <rect width="2400" height="1350" fill="url(#goldGlow)"/>
+  <rect width="2400" height="1350" fill="url(#blueGlow)"/>
+
+  <g opacity="0.8"><path d="M 428.4 292.6 Q 978.3 213.2 1669.3 29.7" stroke="rgba(243,210,122,0.100)" stroke-width="2.09" fill="none"/><path d="M 1585.8 1353.9 Q 1539.1 621.6 1972.5 1.5" stroke="rgba(243,210,122,0.135)" stroke-width="1.71" fill="none"/><path d="M 2328.3 1382.9 Q 1967.2 831.2 869.9 292.2" stroke="rgba(243,210,122,0.094)" stroke-width="1.37" fill="none"/><path d="M 291.6 1339.1 Q 651.5 1407.3 982.3 1404.1" stroke="rgba(243,210,122,0.135)" stroke-width="1.59" fill="none"/><path d="M 701.6 920.5 Q 343.8 1167.0 138.4 1221.4" stroke="rgba(243,210,122,0.090)" stroke-width="1.37" fill="none"/><path d="M -168.4 227.0 Q 11.4 267.2 47.9 297.7" stroke="rgba(243,210,122,0.114)" stroke-width="1.12" fill="none"/><path d="M 298.7 323.0 Q 338.9 686.9 809.4 712.8" stroke="rgba(243,210,122,0.082)" stroke-width="1.78" fill="none"/><path d="M 382.0 1153.0 Q 766.6 1269.6 1840.4 1207.6" stroke="rgba(243,210,122,0.105)" stroke-width="1.21" fill="none"/><path d="M 1715.8 364.0 Q 1316.5 202.1 1168.2 474.2" stroke="rgba(243,210,122,0.083)" stroke-width="1.41" fill="none"/><path d="M 2015.0 659.6 Q 1178.1 570.6 817.4 333.6" stroke="rgba(243,210,122,0.063)" stroke-width="1.25" fill="none"/><path d="M -178.8 1326.2 Q 5.4 1555.4 675.3 1402.4" stroke="rgba(243,210,122,0.123)" stroke-width="1.66" fill="none"/><path d="M 1846.5 722.1 Q 1323.5 1027.2 405.4 1260.2" stroke="rgba(243,210,122,0.113)" stroke-width="1.37" fill="none"/><path d="M 2013.9 584.8 Q 1001.2 507.4 513.6 661.6" stroke="rgba(243,210,122,0.068)" stroke-width="1.85" fill="none"/><path d="M 1462.6 643.9 Q 2129.5 465.8 2481.7 493.0" stroke="rgba(243,210,122,0.090)" stroke-width="2.14" fill="none"/></g>
+  <g><circle cx="916.9" cy="638.9" r="3.3" fill="rgba(212,175,55,0.091)"/><circle cx="1861.2" cy="1307.9" r="5.9" fill="rgba(212,175,55,0.063)"/><circle cx="2225.3" cy="37.6" r="5.4" fill="rgba(212,175,55,0.096)"/><circle cx="631.2" cy="387.4" r="4.0" fill="rgba(212,175,55,0.076)"/><circle cx="366.9" cy="691.6" r="2.6" fill="rgba(212,175,55,0.123)"/><circle cx="333.6" cy="671.9" r="4.6" fill="rgba(212,175,55,0.113)"/><circle cx="1983.4" cy="1099.9" r="4.6" fill="rgba(212,175,55,0.124)"/><circle cx="127.5" cy="183.4" r="5.8" fill="rgba(212,175,55,0.073)"/><circle cx="444.6" cy="714.6" r="4.6" fill="rgba(212,175,55,0.127)"/><circle cx="1527.7" cy="1010.5" r="2.6" fill="rgba(212,175,55,0.057)"/><circle cx="2237.0" cy="173.6" r="5.3" fill="rgba(212,175,55,0.068)"/><circle cx="1965.6" cy="541.0" r="5.7" fill="rgba(212,175,55,0.060)"/><circle cx="545.8" cy="297.1" r="5.0" fill="rgba(212,175,55,0.075)"/><circle cx="122.0" cy="566.5" r="4.6" fill="rgba(212,175,55,0.098)"/><circle cx="1737.8" cy="511.0" r="3.9" fill="rgba(212,175,55,0.059)"/><circle cx="1405.8" cy="1084.8" r="5.5" fill="rgba(212,175,55,0.109)"/><circle cx="1287.3" cy="443.7" r="2.4" fill="rgba(212,175,55,0.136)"/><circle cx="22.7" cy="582.8" r="2.5" fill="rgba(212,175,55,0.054)"/><circle cx="1794.3" cy="397.8" r="3.0" fill="rgba(212,175,55,0.126)"/><circle cx="531.6" cy="828.1" r="2.8" fill="rgba(212,175,55,0.119)"/><circle cx="158.3" cy="845.9" r="3.0" fill="rgba(212,175,55,0.081)"/><circle cx="881.3" cy="425.7" r="3.5" fill="rgba(212,175,55,0.071)"/><circle cx="1557.3" cy="629.6" r="3.0" fill="rgba(212,175,55,0.072)"/><circle cx="215.3" cy="390.9" r="4.0" fill="rgba(212,175,55,0.120)"/><circle cx="2044.2" cy="778.1" r="5.2" fill="rgba(212,175,55,0.087)"/><circle cx="2350.6" cy="400.4" r="3.9" fill="rgba(212,175,55,0.124)"/><circle cx="795.5" cy="710.7" r="4.9" fill="rgba(212,175,55,0.089)"/><circle cx="1593.0" cy="60.7" r="5.4" fill="rgba(212,175,55,0.103)"/><circle cx="433.5" cy="690.2" r="2.2" fill="rgba(212,175,55,0.069)"/><circle cx="1248.9" cy="654.2" r="5.1" fill="rgba(212,175,55,0.092)"/><circle cx="1779.7" cy="191.0" r="5.9" fill="rgba(212,175,55,0.121)"/><circle cx="1755.4" cy="620.7" r="4.7" fill="rgba(212,175,55,0.139)"/><circle cx="2120.6" cy="597.3" r="5.3" fill="rgba(212,175,55,0.078)"/><circle cx="2157.7" cy="287.7" r="5.1" fill="rgba(212,175,55,0.138)"/><circle cx="20.2" cy="1256.6" r="5.9" fill="rgba(212,175,55,0.071)"/><circle cx="1285.7" cy="833.4" r="2.7" fill="rgba(212,175,55,0.065)"/><circle cx="1534.2" cy="133.5" r="3.6" fill="rgba(212,175,55,0.078)"/><circle cx="872.6" cy="769.0" r="2.5" fill="rgba(212,175,55,0.079)"/></g>
+
+  <g filter="url(#blur)" opacity="0.9">
+    <circle cx="1752.0" cy="621.0" r="210" fill="rgba(255,255,255,.04)"/>
+  </g>
+
+  <g><circle cx="1752.0" cy="621.0" r="160" fill="none" stroke="rgba(212,175,55,0.180)" stroke-width="1.2"/><circle cx="1752.0" cy="621.0" r="215" fill="none" stroke="rgba(212,175,55,0.150)" stroke-width="1.2"/><circle cx="1752.0" cy="621.0" r="270" fill="none" stroke="rgba(212,175,55,0.120)" stroke-width="1.2"/><circle cx="1752.0" cy="621.0" r="325" fill="none" stroke="rgba(212,175,55,0.090)" stroke-width="1.2"/></g>
+
+  <g>
+    <rect x="1562.0" y="555.0" width="380" height="132" rx="26" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.10)"/>
+    <text x="1752.0" y="613.0" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="50" fill="rgba(245,247,255,.92)" letter-spacing="2">W3</text>
+    <text x="1752.0" y="655.0" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="22" fill="rgba(245,247,255,.60)" letter-spacing="1">w3.gold</text>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="432.0" cy="1053.0" r="280" fill="rgba(212,175,55,.06)"/>
+    <circle cx="432.0" cy="1053.0" r="279" fill="none" stroke="rgba(255,255,255,.06)"/>
+  </g>
+</svg>
